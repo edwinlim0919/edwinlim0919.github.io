@@ -10,6 +10,7 @@ redirect_from:
 <!--
 Hi, nice to e-meet you! My name is Edwin Lim and I am currently a first-year Electrical and Computer Engineering PhD student working with [James Hoe](https://users.ece.cmu.edu/~jhoe/doku/doku.php) and [Akshitha Sriraman](https://users.ece.cmu.edu/~asrirama/) at Carnegie Mellon University. My research interests lie at the **intersection of computer systems and hardware, with a focus on making modern Machine Learning (ML) applications more efficient and sustainable.** Specifically, my most recent research evaluates the potential of second-life GPUs and geographically distributed workload scheduling for more sustainable ML inference.
 -->
+
 My name is Edwin Lim, and I am an AI Systems Software Engineer at [MangoBoost](https://www.mangoboost.io/). My research interests lie in **making LLM inference energy-efficient across the computing stack, from GPU kernels and the serving engine to the accelerator itself.** I approach this from both sides of the chip.
 
 <!--
@@ -19,6 +20,7 @@ Currently, I am on leave from my PhD to work at... [TBD]
 
 The best way to reach me is through email at **eglim [at] andrew [dot] cmu [dot] edu.**
 -->
+
 At MangoBoost, I build LLM inference systems and contribute a subset of my work to upstream [vLLM](https://github.com/vllm-project/vllm), where **my prefill/decode disaggregation work raised AMD's MI300X performance above NVIDIA's H100 on the InferenceX benchmark for DeepSeek-R1.**
 
 I received my M.S. in Electrical and Computer Engineering from Carnegie Mellon University in 2026, advised by [James Hoe](https://users.ece.cmu.edu/~jhoe/doku/doku.php). My thesis showed that speculative decoding, which earlier work found to increase energy consumption per token, actually saves energy on newer mixture-of-experts model architectures.
@@ -36,6 +38,7 @@ In general, **I love working at the intersection of hardware and software to mak
 - Sustainable computing
 - Hyperscale systems
 -->
+
 Technical Interests
 ======
 In general, **I love working at the intersection of hardware and software to make things run quickly, efficiently, and scalably.** In the distant past, I was primarily rooted in computer architecture, until I realized I have to write code in order for the chips I build to be useful (haha). The following topics, in particular, excite me greatly. The intersection of these fields is where I prefer to work.
