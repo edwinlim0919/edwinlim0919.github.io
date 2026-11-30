@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Edwin Lim"
 title_separator          : "-"
 name                     : &name "Edwin Lim"
-description              : &description "ECE PhD Student @ CMU"
+description              : &description "AI Systems Software Engineer @ MangoBoost"
 url                      : https://edwinlim0919.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "edwinlim0919.github.io"
@@ -21,14 +21,14 @@ repository               : "edwinlim0919.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "website_profile.png"
+  avatar           : "IMG_0313.jpg"
   name             : "Edwin Lim"
   pronouns         : # example: "she/her"  
-  bio              : "ECE PhD Student @ CMU"
-  location         : "Pittsburgh, PA"
-  employer         : "Carnegie Mellon University"
+  bio              : "AI Systems Software Engineer @ MangoBoost"
+  location         : "Bellevue, WA"
+  employer         : "MangoBoost"
   uri              : # URL
-  email            : "eglim@andrew.cmu.edu" 
+  email            : "edwinlim0919@gmail.com" 
 
   # Academic websites
   #arxiv            : # URL - Update with the correct link to your profile
