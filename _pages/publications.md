@@ -27,4 +27,6 @@ author_profile: true
 {% for post in pubs %}{% if post.pubtype == "conference" %}{% include pub-card.html %}{% endif %}{% endfor %}
 <div class="pub-group">Masters Thesis</div>
 {% for post in pubs %}{% if post.pubtype == "thesis" %}{% include pub-card.html %}{% endif %}{% endfor %}
+<div class="pub-group">Patents</div>
+{% for post in pubs %}{% if post.pubtype == "patent" %}{% include pub-card.html %}{% endif %}{% endfor %}
 </div>
