@@ -25,6 +25,6 @@ author_profile: true
 {% assign pubs = site.publications | sort: "date" | reverse %}
 <div class="pub-group">Conference Papers</div>
 {% for post in pubs %}{% if post.pubtype == "conference" %}{% include pub-card.html %}{% endif %}{% endfor %}
-<div class="pub-group">Thesis</div>
+<div class="pub-group">Masters Thesis</div>
 {% for post in pubs %}{% if post.pubtype == "thesis" %}{% include pub-card.html %}{% endif %}{% endfor %}
 </div>
