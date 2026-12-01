@@ -1,6 +1,5 @@
 {% include base_path %}
 <div class="pub-card">
-{% if post.teaser %}<div class="pub-card__img"><img src="{{ base_path }}/images/{{ post.teaser }}" alt="{{ post.teaser_alt | default: post.title }}"></div>{% endif %}
 <div class="pub-card__body">
 <div class="pub-card__title">{{ post.title }}</div>
 {% if post.authors %}<div class="pub-card__authors">{{ post.authors }}</div>{% endif %}
