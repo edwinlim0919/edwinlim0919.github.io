@@ -9,7 +9,7 @@ author_profile: true
 
 <style>
 .pub-intro { margin-bottom: 0.5em; }
-.pub-group { margin: 1.6em 0 0.2em; padding-bottom: 0.5em; border-bottom: 1px solid #f2f3f3; font-size: 1.25em; font-weight: 700; line-height: 1.2; }
+.pub-group { margin: 1.5em 0 0; font-size: 1.563em; font-weight: 700; line-height: 1.2; }
 .pub-card { padding: 1.2em 0; border-bottom: 1px solid #f2f3f3; }
 .pub-card__title { font-weight: 700; line-height: 1.3; margin-bottom: 0.3em; }
 .pub-card__venue { margin-top: 0.3em; }

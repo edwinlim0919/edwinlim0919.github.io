@@ -39,8 +39,8 @@ In general, **I love working at the intersection of hardware and software to mak
 - Hyperscale systems
 -->
 
-Technical Interests
-======
+<h1 style="margin-top: 1.5em;">Technical Interests</h1>
+
 In general, **I love working at the intersection of hardware and software to make things run quickly, efficiently, and scalably.** In the distant past, I was primarily rooted in computer architecture, until I realized I have to write code in order for the chips I build to be useful (haha). The following topics, in particular, excite me greatly. The intersection of these fields is where I prefer to work.
 - Energy-efficient LLM inference
 - ML systems and serving engines
