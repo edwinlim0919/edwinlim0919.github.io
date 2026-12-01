@@ -1,0 +1,11 @@
+{% include base_path %}
+<div class="pub-card">
+{% if post.teaser %}<div class="pub-card__img"><img src="{{ base_path }}/images/{{ post.teaser }}" alt="{{ post.teaser_alt | default: post.title }}"></div>{% endif %}
+<div class="pub-card__body">
+<div class="pub-card__title">{{ post.title }}</div>
+{% if post.authors %}<div class="pub-card__authors">{{ post.authors }}</div>{% endif %}
+<div class="pub-card__venue"><em>{{ post.venue }}</em>, {{ post.date | date: "%Y" }}{% if post.award %}<span class="pub-card__award">{{ post.award }}</span>{% endif %}</div>
+{% if post.summary %}<div class="pub-card__summary">{{ post.summary }}</div>{% endif %}
+<div class="pub-card__links">{% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}{% if post.pdfurl %}<a href="{{ post.pdfurl }}">PDF</a>{% endif %}{% if post.codeurl %}<a href="{{ post.codeurl }}">Code</a>{% endif %}</div>
+</div>
+</div>
