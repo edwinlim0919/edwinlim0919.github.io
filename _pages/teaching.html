@@ -7,6 +7,28 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<style>
+.teach-group { margin: 1.5em 0 0; font-size: 1.563em; font-weight: 700; line-height: 1.2; }
+.teach-card { padding: 1.2em 0; border-bottom: 1px solid #f2f3f3; }
+.teach-card__title { font-weight: 700; line-height: 1.3; margin-bottom: 0.4em; }
+.teach-card__row { margin-top: 0.35em; }
+.teach-card__role { margin-right: 0.6em; }
+.teach-card__row a { display: inline-block; margin-right: 0.45em; padding: 0.2em 0.75em; border: 1px solid #cfd4d8; border-radius: 4px; font-size: 0.8em; font-weight: 700; text-decoration: none; }
+.teach-card__row a:hover { background: #f2f3f3; }
+</style>
+
+<div class="teach-list">
+<div class="teach-group">UC Berkeley</div>
+
+<div class="teach-card">
+<div class="teach-card__title">CS 152: Computer Architecture and Engineering</div>
+<div class="teach-card__row"><span class="teach-card__role">Undergraduate Student Instructor</span><a href="{{ base_path }}/teaching/2023-05-09-CS152">Spring 2023</a></div>
+</div>
+
+<div class="teach-card">
+<div class="teach-card__title">CS 61C: Great Ideas in Computer Architecture (Machine Structures)</div>
+<div class="teach-card__row"><span class="teach-card__role">Undergraduate Student Instructor</span><a href="{{ base_path }}/teaching/2022-12-13-CS61C">Fall 2022</a><a href="{{ base_path }}/teaching/2021-12-13-CS61C">Fall 2021</a></div>
+<div class="teach-card__row"><span class="teach-card__role">Course Tutor</span><a href="{{ base_path }}/teaching/2022-05-09-CS61C">Spring 2022</a><a href="{{ base_path }}/teaching/2021-08-15-CS61C">Summer 2021</a></div>
+<div class="teach-card__row"><span class="teach-card__role">Academic Intern</span><a href="{{ base_path }}/teaching/2021-05-09-CS61C">Spring 2021</a></div>
+</div>
+</div>
