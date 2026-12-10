@@ -12,6 +12,23 @@
 
 @import "vendor/breakpoint/breakpoint"; // media query mixins
 @import "variables";
+
+/* Light blue theme: colors (must stay between "variables" and the imports below) */
+$blue-page                  : #e4effa; // page background
+$blue-band                  : #d2e3f5; // top navigation bar, one step darker
+$blue-foot                  : #d7dff4; // footer, a touch more periwinkle
+$blue-line                  : #c2d5e9; // dividers and soft borders
+$blue-line-strong           : #a6c1de; // button outlines
+$blue-link                  : #2a69a6; // links
+
+$background-color           : $blue-page;
+$border-color               : $blue-line;
+$link-color                 : $blue-link;
+$link-color-hover           : mix(#000, $link-color, 25%);
+$link-color-visited         : mix(#fff, $link-color, 25%);
+$masthead-link-color        : #4f5f6e; // nav text, darkened to stay readable on the blue bar
+$masthead-link-color-hover  : mix(#000, $masthead-link-color, 25%);
+
 @import "mixins";
 @import "vendor/susy/susy";
 
@@ -43,4 +60,44 @@
 /* Page titles larger than section headings */
 .page__title {
   font-size: $type-size-2;
+}
+
+/* Light blue theme: surfaces */
+.masthead {
+  background: $blue-band;
+  border-bottom-color: $blue-line;
+}
+
+.greedy-nav {
+  background: transparent;
+}
+
+.page__footer {
+  background-color: $blue-foot;
+  border-top-color: $blue-line;
+  color: #5c6976;
+}
+
+/* Cards and buttons on the Publications, OSS, Teaching and CV pages */
+#main .pub-card,
+#main .oss-card,
+#main .teach-card {
+  border-bottom-color: $blue-line;
+}
+
+#main .pub-card__links a,
+#main .teach-card__row a,
+#main .cv-bar a:not(.cv-primary) {
+  border-color: $blue-line-strong;
+  background: rgba(#fff, 0.65);
+}
+
+#main .pub-card__links a:hover,
+#main .teach-card__row a:hover,
+#main .cv-bar a:not(.cv-primary):hover {
+  background: $blue-band;
+}
+
+#main .cv-frame {
+  border-color: $blue-line;
 }
