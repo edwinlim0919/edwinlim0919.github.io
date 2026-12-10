@@ -21,7 +21,7 @@ Currently, I am on leave from my PhD to work at... [TBD]
 The best way to reach me is through email at **eglim [at] andrew [dot] cmu [dot] edu.**
 -->
 
-At MangoBoost, I build LLM inference systems and contribute a subset of my work to upstream [vLLM](https://github.com/vllm-project/vllm), where **my [prefill/decode disaggregation work](/oss/) raised AMD's MI300X performance above NVIDIA's H100 on the InferenceX benchmark for DeepSeek-R1.** I am also currently upstreaming[decode context parallelism (DCP)](/oss/) support for DeepSeek-V4.
+At MangoBoost, I build LLM inference systems and contribute a subset of my work to upstream [vLLM](https://github.com/vllm-project/vllm), where **my [prefill/decode disaggregation work](/oss/) raised AMD's MI300X performance above NVIDIA's H100 on the InferenceX benchmark for DeepSeek-R1.** I am also currently upstreaming [decode context parallelism (DCP)](/oss/) support for DeepSeek-V4.
 
 I received my M.S. in Electrical and Computer Engineering from Carnegie Mellon University in 2026, advised by [James Hoe](https://users.ece.cmu.edu/~jhoe/doku/doku.php). [My thesis](/files/Energy_Efficient_Speculative_Decoding_for_Large_Language_Model_Inference.pdf) showed that speculative decoding, which earlier work found to increase energy consumption per token, actually saves energy on newer mixture-of-experts model architectures.
 
