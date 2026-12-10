@@ -1,0 +1,62 @@
+---
+layout: archive
+title: "Open Source Software"
+permalink: /oss/
+author_profile: true
+---
+
+{% include base_path %}
+
+<style>
+.oss-intro { margin-bottom: 0.5em; }
+.oss-group { margin: 1.5em 0 0; font-size: 1.563em; font-weight: 700; line-height: 1.2; }
+.oss-card { padding: 1.2em 0; border-bottom: 1px solid #f2f3f3; }
+.oss-card__title { font-weight: 700; line-height: 1.3; margin-bottom: 0.3em; }
+.oss-card__summary { margin-bottom: 0.7em; }
+.oss-row { display: flex; align-items: baseline; gap: 0.6em; margin-top: 0.5em; line-height: 1.35; }
+.oss-pill { flex: none; width: 7.2em; text-align: center; border-radius: 999px; font-size: 0.75em; font-weight: 700; }
+.oss-pill--merged { background: #ece5fb; color: #5a32a3; }
+.oss-pill--open { background: #dff3e4; color: #1a6b33; }
+.oss-pill--draft { background: #eceef0; color: #57606a; }
+.oss-pill--progress { background: #fdf3d7; color: #7a5b00; }
+.oss-num { flex: none; font-weight: 700; text-decoration: none; }
+.oss-co { color: #7a8288; font-size: 0.8em; white-space: nowrap; }
+@media (max-width: 600px) { .oss-row { flex-wrap: wrap; } .oss-row .oss-text { flex-basis: 100%; } }
+</style>
+
+<div class="oss-list">
+<div class="oss-intro">I love open source. I believe the future of AI should be open and owned by the people who use it, where anyone can run their own personal intelligence locally, with open-weight models on hardware they can afford. Building toward that future in the open is my favorite part of my work. These are my upstream contributions to <a href="https://github.com/vllm-project/vllm">vLLM</a>, and the rest is on <a href="https://github.com/edwinlim0919">GitHub</a>.</div>
+
+<div class="oss-group">Pull Requests</div>
+
+<div class="oss-card">
+<div class="oss-card__title">MoRIIO Prefill/Decode Disaggregation</div>
+<div class="oss-card__summary">ROCm vLLM bug fixes and optimizations for prefill/decode disaggregation over MoRIIO. The upstreamed code raises AMD Instinct MI300X performance past the NVIDIA H100 on the InferenceX benchmark for DeepSeek-R1.</div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/45222">#45222</a><span class="oss-text">[Bugfix] MoRIIO toy P/D proxy: add /health <span class="oss-co">(co-author)</span></span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/47495">#47495</a><span class="oss-text">[Bugfix][KV-transfer] MoRIIO: retry RDMA send-queue-full backpressure instead of failing the read</span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/46115">#46115</a><span class="oss-text">[Bugfix] MoRIIO toy P/D proxy: fix DP-rank index aliasing + harden for high-concurrency bursts</span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/45224">#45224</a><span class="oss-text">[Bugfix][Core] shm_broadcast: bound idle reader waits and release read slots <span class="oss-co">(co-author)</span></span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/46116">#46116</a><span class="oss-text">[Core][KV-transfer] MoRIIO: heterogeneous TP&lt;-&gt;DP prefill/decode read routing</span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/45227">#45227</a><span class="oss-text">[Bugfix][ROCm] AITER MLA: size MTP verification decode metadata for real qlen/dtype <span class="oss-co">(co-author)</span></span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Merged</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/48534">#48534</a><span class="oss-text">[Bugfix][KV-transfer] MoRIIO: per-layer READ-completion barrier in wait_for_layer_load</span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--open">Open</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/50173">#50173</a><span class="oss-text">[Bugfix][Core][Spec Decode] Skip spec-decode block reservation on the external-KV-load step (P/D)</span></div>
+</div>
+
+<div class="oss-card">
+<div class="oss-card__title">DeepSeek-V4 Decode Context Parallelism (DCP)</div>
+<div class="oss-row"><span class="oss-pill oss-pill--draft">Draft</span><a class="oss-num" href="https://github.com/vllm-project/vllm/pull/57239">#57239</a><span class="oss-text">[WIP][Model][ROCm][DCP] DeepSeek-V4 decode context parallelism</span></div>
+</div>
+
+<div class="oss-group">RFCs</div>
+
+<div class="oss-card">
+<div class="oss-card__title">MoRIIO Prefill/Decode Disaggregation</div>
+<div class="oss-row"><span class="oss-pill oss-pill--progress">In progress</span><a class="oss-num" href="https://github.com/vllm-project/vllm/issues/49643">#49643</a><span class="oss-text">[RFC]: Enable full CUDA graphs for MoRIIO READ mode via async KV-load gating</span></div>
+<div class="oss-row"><span class="oss-pill oss-pill--merged">Completed</span><a class="oss-num" href="https://github.com/vllm-project/vllm/issues/46107">#46107</a><span class="oss-text">[RFC]: Heterogeneous TP↔DP parallelism across the P/D disaggregation boundary (MoRIIO)</span></div>
+</div>
+
+<div class="oss-card">
+<div class="oss-card__title">DeepSeek-V4 Decode Context Parallelism (DCP)</div>
+<div class="oss-row"><span class="oss-pill oss-pill--open">Open</span><a class="oss-num" href="https://github.com/vllm-project/vllm/issues/57228">#57228</a><span class="oss-text">[RFC][ROCm]: Decode Context Parallelism (DCP) for DeepSeek-V4 hybrid SWA + compressed KV cache</span></div>
+</div>
+</div>

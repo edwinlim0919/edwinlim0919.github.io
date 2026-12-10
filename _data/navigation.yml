@@ -6,6 +6,9 @@ main:
   - title: "Publications"
     url: /publications/
 
+  - title: "OSS"
+    url: /oss/
+
     #- title: "Talks"
     #url: /talks/    
 

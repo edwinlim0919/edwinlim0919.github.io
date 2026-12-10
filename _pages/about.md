@@ -21,9 +21,9 @@ Currently, I am on leave from my PhD to work at... [TBD]
 The best way to reach me is through email at **eglim [at] andrew [dot] cmu [dot] edu.**
 -->
 
-At MangoBoost, I build LLM inference systems and contribute a subset of my work to upstream [vLLM](https://github.com/vllm-project/vllm), where **my prefill/decode disaggregation work raised AMD's MI300X performance above NVIDIA's H100 on the InferenceX benchmark for DeepSeek-R1.**
+At MangoBoost, I build LLM inference systems and contribute a subset of my work to upstream [vLLM](https://github.com/vllm-project/vllm), where **my [prefill/decode disaggregation work](/oss/) raised AMD's MI300X performance above NVIDIA's H100 on the InferenceX benchmark for DeepSeek-R1.** I am also currently upstreaming[decode context parallelism (DCP)](/oss/) support for DeepSeek-V4.
 
-I received my M.S. in Electrical and Computer Engineering from Carnegie Mellon University in 2026, advised by [James Hoe](https://users.ece.cmu.edu/~jhoe/doku/doku.php). My thesis showed that speculative decoding, which earlier work found to increase energy consumption per token, actually saves energy on newer mixture-of-experts model architectures.
+I received my M.S. in Electrical and Computer Engineering from Carnegie Mellon University in 2026, advised by [James Hoe](https://users.ece.cmu.edu/~jhoe/doku/doku.php). [My thesis](/files/Energy_Efficient_Speculative_Decoding_for_Large_Language_Model_Inference.pdf) showed that speculative decoding, which earlier work found to increase energy consumption per token, actually saves energy on newer mixture-of-experts model architectures.
 
 I completed my undergraduate studies in Electrical Engineering and Computer Sciences at UC Berkeley (Class of 2023), where I was fortunate to work with [Sagar Karandikar](https://sagark.org/) and [Krste Asanović](https://people.eecs.berkeley.edu/~krste/) on computer architecture research within the [SLICE Lab](https://slice.eecs.berkeley.edu/). Here, **I focused on enabling [multi-FPGA accelerated simulation of large-scale RTL designs](https://people.eecs.berkeley.edu/~ysshao/assets/papers/ISCA2024-FireAxe.pdf) and building [hardware (de)compression accelerators for hyperscale SoCs](https://dl.acm.org/doi/pdf/10.1145/3579371.3589074).**
 
