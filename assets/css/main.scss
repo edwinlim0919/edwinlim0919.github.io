@@ -16,7 +16,7 @@
 /* Light blue theme: colors (must stay between "variables" and the imports below) */
 $blue-page                  : #d2e3f5; // page background
 $blue-band                  : #bdd5f0; // top navigation bar, one step darker
-$blue-foot                  : #c4cfee; // footer, a touch more periwinkle
+$blue-foot                  : $blue-band; // footer, same as the top bar
 $blue-line                  : #adc6e2; // dividers and soft borders
 $blue-line-strong           : #8fb0d5; // button outlines
 $blue-link                  : #235a92; // links
@@ -75,7 +75,14 @@ $masthead-link-color-hover  : mix(#000, $masthead-link-color, 25%);
 .page__footer {
   background-color: $blue-foot;
   border-top-color: $blue-line;
-  color: #4e5b68;
+  color: $masthead-link-color;
+
+  .fas,
+  .fab,
+  .far,
+  .fal {
+    color: $masthead-link-color;
+  }
 }
 
 /* Cards and buttons on the Publications, OSS, Teaching and CV pages */
