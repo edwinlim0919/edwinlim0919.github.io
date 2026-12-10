@@ -14,19 +14,19 @@
 @import "variables";
 
 /* Light blue theme: colors (must stay between "variables" and the imports below) */
-$blue-page                  : #e4effa; // page background
-$blue-band                  : #d2e3f5; // top navigation bar, one step darker
-$blue-foot                  : #d7dff4; // footer, a touch more periwinkle
-$blue-line                  : #c2d5e9; // dividers and soft borders
-$blue-line-strong           : #a6c1de; // button outlines
-$blue-link                  : #2a69a6; // links
+$blue-page                  : #d2e3f5; // page background
+$blue-band                  : #bdd5f0; // top navigation bar, one step darker
+$blue-foot                  : #c4cfee; // footer, a touch more periwinkle
+$blue-line                  : #adc6e2; // dividers and soft borders
+$blue-line-strong           : #8fb0d5; // button outlines
+$blue-link                  : #235a92; // links
 
 $background-color           : $blue-page;
 $border-color               : $blue-line;
 $link-color                 : $blue-link;
 $link-color-hover           : mix(#000, $link-color, 25%);
 $link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : #4f5f6e; // nav text, darkened to stay readable on the blue bar
+$masthead-link-color        : #435260; // nav text, darkened to stay readable on the blue bar
 $masthead-link-color-hover  : mix(#000, $masthead-link-color, 25%);
 
 @import "mixins";
@@ -75,7 +75,7 @@ $masthead-link-color-hover  : mix(#000, $masthead-link-color, 25%);
 .page__footer {
   background-color: $blue-foot;
   border-top-color: $blue-line;
-  color: #5c6976;
+  color: #4e5b68;
 }
 
 /* Cards and buttons on the Publications, OSS, Teaching and CV pages */
@@ -100,4 +100,10 @@ $masthead-link-color-hover  : mix(#000, $masthead-link-color, 25%);
 
 #main .cv-frame {
   border-color: $blue-line;
+}
+
+/* Small gray labels, darkened to stay readable on blue */
+#main .oss-co,
+#main .cv-updated {
+  color: #53606d;
 }
